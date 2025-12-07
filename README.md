@@ -4,7 +4,7 @@
 
 <p align="center">Code release and supplementary materials for：</p>
 
-**<p align="center">"Enhancing the Reusability of Test Cases via Self-Ensemble Distillation for DNN-based Software"</p>**
+**<p align="center">"TFAFuzz：Transferable Fuzzing via Distillation for Image-Based Deep Learning Systems"</p>**
 
 ## Datasets
 - [CIFAR-10](http://www.cs.toronto.edu/~kriz/cifar.html)
