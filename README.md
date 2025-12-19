@@ -1,4 +1,4 @@
-# TFAFuzz
+# TIAFuzz
 
 **<p align="center">A Reusable sparse adversarial test case generation method for CV(computer Vision) software</p>**
 
